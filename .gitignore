@@ -1,0 +1,48 @@
+# Claude Code / OMC
+.claude/
+.claude.json
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.mcp.json
+.omc/
+.superpowers/
+**/docs/superpowers/
+
+# 민감정보 / 환경변수
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*secrets*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# IDE / 에디터
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# Gradle
+.gradle/
+build/
