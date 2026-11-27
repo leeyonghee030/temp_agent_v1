@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}}</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100dvh;
+            overflow: hidden;
+            background: #10131a;
+        }
+
+        canvas {
+            display: block;
+        }
+
+        h1 {
+            position: fixed;
+            top: 1rem;
+            left: 1.5rem;
+            margin: 0;
+            color: #fff;
+            font: bold clamp(1.25rem, 1rem + 1.5vw, 2rem) sans-serif;
+        }
+    </style>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.min.js"
+            }
+        }
+    </script>
+    <script type="module" src="/js/home.js"></script>
+</head>
+<body>
+    <h1>{{title}}</h1>
+</body>
+</html>
